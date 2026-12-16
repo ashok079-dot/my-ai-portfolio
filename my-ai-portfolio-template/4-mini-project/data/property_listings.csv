@@ -1,0 +1,101 @@
+listing_id,locality,bhk,area_sqft,price_lakhs,furnishing,amenities
+CHN0001,Sholinganallur,3,1630,12.2,Semi,Rainwater Harvesting;Children's Play Area;Lift
+CHN0002,Sholinganallur,1,560,2.96,Unfurnished,Children's Play Area;Gym;CCTV;Rainwater Harvesting;Swimming Pool;Lift;Power Backup
+CHN0003,Pallikaranai,3,1370,7.1,Unfurnished,Rainwater Harvesting;Swimming Pool;Lift;CCTV;Clubhouse
+CHN0004,Guindy,1,590,4.74,Unfurnished,Rainwater Harvesting;Gym;Intercom;Covered Parking;Lift
+CHN0005,Ambattur,3,1540,7.76,Unfurnished,Power Backup;Security;Garden;Gym;Swimming Pool
+CHN0006,Chromepet,3,780,4.35,Semi,Power Backup;CCTV;Children's Play Area;Swimming Pool
+CHN0007,Chromepet,4,1780,8.59,Semi,Garden;Security;Children's Play Area
+CHN0008,Sholinganallur,2,800,5.23,Unfurnished,Visitor Parking;CCTV;Power Backup;Swimming Pool;Intercom;Gym
+CHN0009,Medavakkam,3,1070,7.41,Unfurnished,CCTV;Covered Parking;Lift;Garden;Power Backup;Rainwater Harvesting;Children's Play Area
+CHN0010,Medavakkam,3,1350,7.07,Semi,Jogging Track;Lift;Visitor Parking;Covered Parking;Clubhouse;Swimming Pool;Security
+CHN0011,Mogappair,1,460,2.69,Semi,Jogging Track;Visitor Parking;Swimming Pool
+CHN0012,Thoraipakkam,3,1550,9.14,Unfurnished,Lift;Rainwater Harvesting;Security;CCTV;Jogging Track;Covered Parking;Intercom
+CHN0013,Adyar,3,1540,12.03,Full,Jogging Track;Covered Parking;Clubhouse;Power Backup;Visitor Parking;CCTV
+CHN0014,Velachery,4,1800,15.3,Semi,Garden;Intercom;Jogging Track;Gym;Swimming Pool;Children's Play Area;Security
+CHN0015,Sholinganallur,2,870,4.87,Semi,Lift;Covered Parking;Intercom;Visitor Parking
+CHN0016,Anna Nagar,1,540,3.99,Unfurnished,Gym;Clubhouse;Power Backup;Rainwater Harvesting;Visitor Parking;CCTV
+CHN0017,Anna Nagar,2,790,6.34,Unfurnished,Visitor Parking;Jogging Track;Garden
+CHN0018,Medavakkam,1,560,3.11,Full,Clubhouse;CCTV;Power Backup;Children's Play Area
+CHN0019,Anna Nagar,2,640,4.85,Full,Jogging Track;Lift;Covered Parking;Gym;Power Backup;Children's Play Area;CCTV
+CHN0020,Ambattur,2,1020,4.08,Unfurnished,Swimming Pool;Garden;CCTV;Jogging Track;Children's Play Area;Clubhouse
+CHN0021,Sholinganallur,3,1290,9.12,Semi,Lift;Rainwater Harvesting;CCTV
+CHN0022,Ambattur,2,950,4.38,Full,Covered Parking;Rainwater Harvesting;Jogging Track;Visitor Parking
+CHN0023,OMR,3,990,5.18,Unfurnished,Rainwater Harvesting;Clubhouse;Security;Swimming Pool;Gym;Intercom;Jogging Track
+CHN0024,Velachery,2,1150,9.64,Semi,Lift;CCTV;Rainwater Harvesting
+CHN0025,Sholinganallur,4,2170,17.14,Full,Security;Swimming Pool;Power Backup;CCTV
+CHN0026,Mogappair,3,1440,11.15,Full,Visitor Parking;Clubhouse;Swimming Pool
+CHN0027,Porur,4,2580,13.16,Semi,Rainwater Harvesting;Gym;Intercom;Security;Garden
+CHN0028,Ambattur,3,1730,10.53,Unfurnished,Covered Parking;Visitor Parking;Children's Play Area
+CHN0029,Velachery,3,1650,10.85,Unfurnished,Clubhouse;Lift;Covered Parking;Intercom;Power Backup;Jogging Track
+CHN0030,Tambaram,1,570,2.27,Unfurnished,Garden;Lift;Security;Gym;Visitor Parking
+CHN0031,Ambattur,3,1260,8.04,Semi,Jogging Track;Power Backup;Garden;Children's Play Area
+CHN0032,Mogappair,1,630,4.45,Unfurnished,Swimming Pool;Power Backup;Intercom;Covered Parking
+CHN0033,Sholinganallur,2,1110,8.24,Semi,Lift;Visitor Parking;Gym;Children's Play Area
+CHN0034,Ambattur,2,990,5.42,Unfurnished,Visitor Parking;Clubhouse;Security;Lift;Covered Parking;Swimming Pool
+CHN0035,Anna Nagar,2,1060,8.46,Semi,Clubhouse;Covered Parking;Children's Play Area;Rainwater Harvesting;Gym;Swimming Pool;Lift
+CHN0036,Adyar,3,1400,13.91,Semi,Security;Children's Play Area;Covered Parking;Visitor Parking
+CHN0037,Anna Nagar,4,1700,15.91,Semi,Children's Play Area;Intercom;Swimming Pool;Clubhouse;Power Backup
+CHN0038,Chromepet,2,790,4.84,Full,Children's Play Area;Clubhouse;Lift;Swimming Pool;Visitor Parking
+CHN0039,Tambaram,2,990,5.2,Semi,Visitor Parking;Covered Parking;Swimming Pool;Clubhouse
+CHN0040,OMR,3,1140,7.14,Full,Gym;Garden;Jogging Track;Power Backup;Lift
+CHN0041,Pallikaranai,1,670,4.23,Full,CCTV;Children's Play Area;Gym;Power Backup;Lift;Covered Parking
+CHN0042,Sholinganallur,3,1410,8.83,Semi,Gym;Covered Parking;CCTV;Power Backup;Intercom;Clubhouse;Security
+CHN0043,Mogappair,4,2400,16.96,Full,Intercom;CCTV;Garden;Swimming Pool
+CHN0044,Ambattur,3,1240,6.6,Semi,Swimming Pool;CCTV;Covered Parking;Jogging Track
+CHN0045,Anna Nagar,2,780,5.51,Unfurnished,Covered Parking;Children's Play Area;Garden;Security
+CHN0046,Medavakkam,2,1220,8.16,Unfurnished,Intercom;Lift;Rainwater Harvesting;Children's Play Area;CCTV;Garden;Security
+CHN0047,Ambattur,2,700,4.26,Semi,CCTV;Gym;Swimming Pool;Children's Play Area
+CHN0048,Medavakkam,2,1150,7.46,Semi,Power Backup;Rainwater Harvesting;Clubhouse;Lift;Children's Play Area;Visitor Parking
+CHN0049,Velachery,1,400,2.65,Unfurnished,Garden;Children's Play Area;Swimming Pool;Jogging Track;Intercom
+CHN0050,Perungudi,3,1650,14.29,Unfurnished,Visitor Parking;Covered Parking;Jogging Track;Lift
+CHN0051,Adyar,3,1590,14.85,Unfurnished,Gym;CCTV;Intercom;Swimming Pool;Security;Power Backup;Covered Parking
+CHN0052,Velachery,3,1400,8.66,Unfurnished,Children's Play Area;Intercom;Gym;Covered Parking;Rainwater Harvesting;Garden
+CHN0053,OMR,1,570,3.03,Semi,Children's Play Area;Visitor Parking;Security;Covered Parking;Clubhouse;Intercom;Lift
+CHN0054,Ambattur,3,1000,6.03,Full,Intercom;Power Backup;Children's Play Area;Garden;Clubhouse;Swimming Pool
+CHN0055,Perungudi,3,1800,12.43,Semi,Jogging Track;Covered Parking;Swimming Pool;CCTV
+CHN0056,Perungudi,2,820,4.66,Unfurnished,Power Backup;CCTV;Gym;Security;Swimming Pool
+CHN0057,Porur,2,1120,5.83,Full,CCTV;Clubhouse;Gym;Jogging Track;Visitor Parking;Rainwater Harvesting
+CHN0058,Anna Nagar,3,1200,9.55,Semi,Security;CCTV;Clubhouse;Intercom;Jogging Track;Children's Play Area;Rainwater Harvesting
+CHN0059,Sholinganallur,2,820,5.56,Unfurnished,Gym;Jogging Track;Intercom;CCTV
+CHN0060,OMR,2,980,8.0,Full,Gym;Security;Power Backup;Swimming Pool;Lift
+CHN0061,Adyar,3,1490,15.17,Full,Covered Parking;Lift;Rainwater Harvesting;Swimming Pool;CCTV;Intercom
+CHN0062,Velachery,2,980,6.05,Full,Children's Play Area;CCTV;Covered Parking
+CHN0063,Pallikaranai,3,1390,6.82,Unfurnished,Garden;Children's Play Area;Rainwater Harvesting;Intercom;Visitor Parking;Gym;Jogging Track
+CHN0064,Perungudi,2,860,6.24,Full,Lift;Rainwater Harvesting;Intercom;Covered Parking;Gym;Garden;Swimming Pool
+CHN0065,Anna Nagar,3,1520,13.8,Semi,Lift;Gym;Swimming Pool;Intercom;CCTV
+CHN0066,Sholinganallur,1,590,4.03,Semi,Children's Play Area;Covered Parking;Clubhouse;Gym
+CHN0067,Anna Nagar,3,1810,16.82,Unfurnished,Swimming Pool;CCTV;Covered Parking;Garden;Jogging Track;Children's Play Area;Rainwater Harvesting
+CHN0068,Perungudi,2,790,5.52,Unfurnished,Rainwater Harvesting;Swimming Pool;Lift;Covered Parking;Gym
+CHN0069,Adyar,4,2270,22.95,Semi,CCTV;Clubhouse;Visitor Parking;Jogging Track
+CHN0070,Velachery,4,1680,14.3,Semi,Security;Children's Play Area;Jogging Track;Intercom;Covered Parking;Power Backup
+CHN0071,Medavakkam,2,900,4.53,Unfurnished,Garden;Children's Play Area;Clubhouse
+CHN0072,Adyar,3,1270,9.19,Semi,Security;Rainwater Harvesting;CCTV;Visitor Parking;Intercom;Lift;Gym
+CHN0073,Guindy,2,1030,8.27,Unfurnished,Intercom;Power Backup;Swimming Pool;Clubhouse
+CHN0074,Medavakkam,1,600,2.93,Semi,Visitor Parking;Power Backup;CCTV
+CHN0075,Medavakkam,4,1910,11.06,Unfurnished,Gym;Rainwater Harvesting;Clubhouse;Power Backup;Covered Parking;Swimming Pool
+CHN0076,Ambattur,3,1800,8.64,Semi,Swimming Pool;Intercom;Jogging Track
+CHN0077,Ambattur,3,1150,5.7,Semi,Children's Play Area;CCTV;Security;Gym;Visitor Parking;Jogging Track;Rainwater Harvesting
+CHN0078,Medavakkam,3,1280,8.94,Semi,Children's Play Area;Visitor Parking;Garden;Power Backup;CCTV;Lift
+CHN0079,Anna Nagar,1,620,4.48,Full,Children's Play Area;Visitor Parking;Power Backup;Covered Parking
+CHN0080,Porur,2,920,4.32,Unfurnished,Jogging Track;Visitor Parking;Clubhouse;Children's Play Area;Security
+CHN0081,Thoraipakkam,3,1650,12.41,Unfurnished,Gym;Intercom;Covered Parking;Children's Play Area;Garden
+CHN0082,Mogappair,3,1270,10.25,Semi,Security;Garden;Lift
+CHN0083,Thoraipakkam,2,880,5.43,Semi,Rainwater Harvesting;Children's Play Area;Jogging Track
+CHN0084,Perungudi,3,1540,10.28,Semi,Visitor Parking;Lift;CCTV;Swimming Pool;Clubhouse
+CHN0085,OMR,2,810,4.63,Unfurnished,Gym;Children's Play Area;CCTV;Covered Parking;Jogging Track
+CHN0086,Tambaram,2,1000,4.11,Semi,Swimming Pool;Lift;Rainwater Harvesting;Visitor Parking;Garden;CCTV
+CHN0087,Sholinganallur,3,1770,9.31,Unfurnished,Visitor Parking;Garden;Intercom;Jogging Track;Power Backup
+CHN0088,Guindy,3,1220,9.01,Unfurnished,Security;Intercom;Power Backup;Covered Parking;Swimming Pool;Jogging Track;Children's Play Area
+CHN0089,Tambaram,2,1070,4.56,Unfurnished,Garden;Swimming Pool;Intercom;Security;Covered Parking;CCTV
+CHN0090,Velachery,4,2350,20.09,Semi,Security;Covered Parking;Children's Play Area;Lift;Swimming Pool;Clubhouse;Garden
+CHN0091,OMR,2,840,4.92,Full,CCTV;Lift;Rainwater Harvesting;Clubhouse
+CHN0092,OMR,2,740,4.88,Semi,Visitor Parking;Children's Play Area;Covered Parking;Power Backup;Lift
+CHN0093,Anna Nagar,4,1920,15.72,Unfurnished,Children's Play Area;Rainwater Harvesting;Intercom;Power Backup;Jogging Track;Covered Parking;CCTV
+CHN0094,Porur,3,1700,9.6,Unfurnished,Jogging Track;Security;Covered Parking;Visitor Parking
+CHN0095,Adyar,2,1120,12.9,Full,Covered Parking;Visitor Parking;Gym;Garden;Rainwater Harvesting;Lift
+CHN0096,Tambaram,1,470,2.13,Semi,Gym;Rainwater Harvesting;Jogging Track;Intercom;Security;Power Backup;Lift
+CHN0097,Thoraipakkam,2,1390,11.24,Unfurnished,Lift;Security;Gym;Rainwater Harvesting
+CHN0098,Velachery,2,900,6.41,Semi,CCTV;Jogging Track;Security
+CHN0099,OMR,2,1080,8.22,Full,CCTV;Visitor Parking;Lift;Intercom;Jogging Track
+CHN0100,Medavakkam,3,1620,9.31,Semi,Security;Rainwater Harvesting;Power Backup
